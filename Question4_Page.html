@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midterm Question 4: Page 1</title>
+    <style>
+        *{
+            font-family: Arial, sans-serif;
+        }
+        body{
+            background-color: aliceblue;
+        }
+        header, footer {
+            background-color: darkcyan;
+            color: white;
+            border-radius: 10px;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+        }
+        header h1{
+            font-size: 30px;
+        }
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+        }
+        footer{
+            align-content: center;
+            text-align: center;
+        }
+        main{
+            display: grid;
+            grid-template-columns: 1fr 4fr;
+        }
+        #categories{
+            background-color: darkslategrey;
+            color: white;
+            margin: 10px 10px 10px 0px;
+            border-radius: 10px;
+            padding: 10px;
+        }
+        li{
+            margin: 10px 0px;
+        }
+        #plan-products{
+            background-color: white;
+            border-radius: 10px;
+            margin: 10px 0px 10px 10px;
+            padding: 10px;
+        }
+        #flexbox{
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .flexbox-box-style-1{
+            width: 100%;
+            border: 2px solid darkcyan;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .flexbox-box-style-2 {
+            width: 100%;
+            background-color: darkcyan;
+            border-radius: 10px;
+            text-align: center;
+            color: white;
+        }
+        .price{
+            font-size: 40px;
+        }
+        #gridbox{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+        }
+        .grid-box{
+            width: 100%;
+            text-align: center;
+            background-color: gold;
+            border-radius: 10px;
+            padding: 10px 0px
+        }
+        .important{
+            grid-column: span 2;
+            background-color: indianred;
+            color: white;
+        }
+
+        @media (max-width : 480px){
+            header{
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+            header h1{
+                text-align: center;
+            }
+            main{
+                display: grid;
+                grid-template-columns: 1fr;
+            }
+            #gridbox{
+                grid-template-columns: 1fr;
+            }
+            .grid-box{
+                grid-column: span 2;
+            }
+            #flexbox{
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>MyShop</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <div id="categories">
+            <h2>Categories</h2>
+            <ul>
+                <li>Laptops</li>
+                <li>Phones</li>
+                <li>Tablets</li>
+                <li>Accessories</li>
+            </ul>
+        </div>
+        <div id="plan-products">
+            <h1>Choose your plan (Flexbox)</h1>
+            <div id="flexbox">
+                <div class="flexbox-box-style-1">
+                    <h2>Basic</h2>
+                    <p class="price"><b>$5</b></p>
+                    <p>1 user</p>
+                </div>
+                <div class="flexbox-box-style-2">
+                    <h2>Pro</h2>
+                    <p class="price"><b>$15</b></p>
+                    <p>5 users</p>
+                </div>
+                <div class="flexbox-box-style-1">
+                    <h2>Team</h2>
+                    <p class="price"><b>$30</b></p>
+                    <p>Unlimited</p>
+                </div>
+            </div>
+            <h1>Featured Products (Grid)</h1>
+            <div id="gridbox">
+                <div class="grid-box important">
+                    <p><b>sale 50% off!</b></p>
+                </div>
+                <div class="grid-box">
+                    <p>Laptop</p>
+                </div>
+                <div class="grid-box">
+                    <p>Phone</p>
+                </div>
+                <div class="grid-box">
+                    <p>Tablet</p>
+                </div>
+                <div class="grid-box">
+                    <p>Watch</p>
+                </div>
+                <div class="grid-box">
+                    <p>Camera</p>
+                </div>
+                <div class="grid-box important">
+                    <p><b>Free shipping over $100</b></p>
+                </div>
+                <div class="grid-box">
+                    <p>Mouse</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 MyShop - All rights reserved</p>
+    </footer>
+</body>
+</html>
